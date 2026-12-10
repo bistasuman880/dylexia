@@ -636,3 +636,7 @@ strong, b { font-weight: 600; }
   .tile, .t-d span { animation: none; }
 }
 .control-group h3 { text-transform: none; letter-spacing: 0; font-family: var(--font-head); font-weight: 600; font-size: 1.05rem; color: var(--ink); }
+.btn { white-space: nowrap; }
+.btn-small { font-size: .95rem; padding: 8px 16px; box-shadow: 0 3px 0 rgba(30, 42, 68, .18); }
+.btn-small.btn-primary { box-shadow: 0 3px 0 #1f3f96; }
+@media (max-width: 520px) { .logo { font-size: 1.15rem; } .btn-small { padding: 7px 12px; font-size: .9rem; } }
