@@ -2,8 +2,8 @@
 
 A dyslexia-friendly reading website, built for a hackathon.
 
-- **3D intro (`intro.html`)**: meet Sam, a young man with dyslexia, trying to read a chalkboard whose letters wobble and flip. Press **Help Sam read** to calm the letters.
-- **Main site (`index.html`)**: what dyslexia is, what it can feel like, and a **Reader** tool: paste text, then change the font, letter and word spacing, colours and reading ruler, split words into syllables, or have it read aloud.
+- **3D intro (`index.html`, the home page)**: meet Sam, a young man with dyslexia, trying to read a chalkboard whose letters wobble and flip. Press **Help Sam read** to calm the letters.
+- **Main site (`home.html`)**: what dyslexia is, what it can feel like, and a **Reader** tool: paste text, then change the font, letter and word spacing, colours and reading ruler, split words into syllables, or have it read aloud.
 - Demo **Log in / Sign up** stored in the browser (not a real account system).
 
 ## Run it locally

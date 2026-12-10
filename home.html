@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadBright: reading made easier for dyslexic minds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo"><span class="logo-mark">Rb</span> ReadBright</a>
+    <nav>
+      <a href="#about">About dyslexia</a>
+      <a href="#reader">Try the reader</a>
+      <a href="#features">Features</a>
+      <a href="index.html">Meet Sam (3D)</a>
+    </nav>
+    <div class="auth" id="authArea">
+      <div class="auth-out" id="authOut">
+        <button class="btn btn-small btn-ghost" type="button" data-auth="login">Log in</button>
+        <button class="btn btn-small btn-primary" type="button" data-auth="signup">Sign up</button>
+      </div>
+      <div class="auth-in" id="authIn" hidden>
+        <span class="avatar" id="userInitial" aria-hidden="true"></span>
+        <span class="hello">Hi, <b id="userName"></b></span>
+        <button class="btn btn-small btn-ghost" type="button" id="logoutBtn">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- LOGIN / SIGN UP -->
+  <dialog class="auth-modal" id="authModal" aria-labelledby="authTitle">
+    <button class="modal-close" type="button" id="authClose" aria-label="Close">×</button>
+    <div class="auth-tabs" role="tablist">
+      <button type="button" role="tab" id="tabLogin" data-tab="login">Log in</button>
+      <button type="button" role="tab" id="tabSignup" data-tab="signup">Sign up</button>
+    </div>
+    <h2 id="authTitle">Welcome back</h2>
+    <p class="auth-sub" id="authSub">Log in to keep your reading settings with you.</p>
+
+    <form id="loginForm" novalidate>
+      <label>Email <input type="email" name="email" autocomplete="email" required /></label>
+      <label>Password <input type="password" name="password" autocomplete="current-password" required /></label>
+      <p class="form-error" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Log in</button>
+      <p class="switch">New here? <button type="button" class="link" data-tab="signup">Create an account</button></p>
+    </form>
+
+    <form id="signupForm" novalidate hidden>
+      <label>Name <input type="text" name="name" autocomplete="name" required /></label>
+      <label>Email <input type="email" name="email" autocomplete="email" required /></label>
+      <label>Password <span class="field-hint">at least 6 characters</span>
+        <input type="password" name="password" autocomplete="new-password" minlength="6" required /></label>
+      <p class="form-error" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Create account</button>
+      <p class="switch">Already have an account? <button type="button" class="link" data-tab="login">Log in</button></p>
+    </form>
+  </dialog>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Built for the 1 in 10 people with dyslexia</p>
+        <h1>Reading should feel <span class="hl">easy</span>, not exhausting.</h1>
+        <p class="lead">ReadBright turns any text into a calmer, clearer page. Change the spacing and colors, hear it read aloud word by word, and break long sentences into small steps.</p>
+        <div class="hero-cta">
+          <a href="#reader" class="btn btn-primary">Start reading</a>
+          <a href="#about" class="btn btn-ghost">Learn about dyslexia</a>
+        </div>
+      </div>
+      <div class="hero-demo" aria-hidden="true">
+        <div class="demo-card before">
+          <span class="tag">Before</span>
+          <p>Dyslexia is a common learning difference that affects reading, spelling and writing, and it is not related to intelligence.</p>
+        </div>
+        <div class="demo-card after">
+          <span class="tag">After</span>
+          <p><b>Dys</b>lexia is a <span class="demo-word">common</span> <b>lear</b>ning difference.</p>
+          <p>It <b>aff</b>ects reading and <b>spel</b>ling.</p>
+          <p>It is <b>not</b> related to intelligence.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>What is dyslexia?</h2>
+      <p class="section-lead">Dyslexia is a lifelong difference in how the brain links sounds to letters. It has nothing to do with how smart someone is.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-num">5–15%</div>
+          <h3>Very common</h3>
+          <p>Millions of people have dyslexia, and many never get a diagnosis.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">b ↔ d</div>
+          <h3>Letters can swap</h3>
+          <p>Similar letters, long words and dense text take extra effort to decode.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">✦</div>
+          <h3>Real strengths</h3>
+          <p>Many dyslexic thinkers are strong at big-picture thinking, creativity and problem-solving.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">↔</div>
+          <h3>Layout matters</h3>
+          <p>More spacing, softer colors and short lines make text measurably easier to read.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PICTURES -->
+    <section id="feel" class="section">
+      <h2>What dyslexia can feel like</h2>
+      <p class="section-lead">Dyslexia isn’t an illness. It’s a different way the brain handles written words. Here’s what that can look like, and where it shines.</p>
+      <div class="gallery">
+        <figure class="pic">
+          <img src="images/letters-flip.svg" alt="An open book where the letters b, d, p and q seem to flip and swap places" loading="lazy" />
+          <figcaption><h3>Letters can flip</h3><p>b, d, p and q are mirror shapes, so they can seem to swap places.</p></figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="images/crowded-text.svg" alt="A crowded, blurry page of text next to a calm, well-spaced page with one line highlighted" loading="lazy" />
+          <figcaption><h3>Text can feel crowded</h3><p>Dense lines blur together. More space and a reading ruler calm the page.</p></figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="images/sound-to-letter.svg" alt="A spoken sound travels along a long, winding path before it connects to its letter" loading="lazy" />
+          <figcaption><h3>Sounds take a longer route</h3><p>Linking a sound to its letter takes extra effort, so reading is slower.</p></figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="images/strengths.svg" alt="A glowing light bulb surrounded by a puzzle piece, a star and a pencil, standing for creativity and problem-solving" loading="lazy" />
+          <figcaption><h3>Big-picture strengths</h3><p>Many dyslexic thinkers shine at creativity, patterns and problem-solving.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- READER TOOL -->
+    <section id="reader" class="section reader-section">
+      <h2>Try the reader</h2>
+      <p class="section-lead">Paste any text, then change the settings until it feels right for you. Your settings are saved on this device.</p>
+
+      <div class="reader-layout">
+        <!-- Controls -->
+        <aside class="panel controls" aria-label="Reading settings">
+          <div class="control-group">
+            <h3>Text</h3>
+            <textarea id="input" rows="6" placeholder="Paste or type text here…"></textarea>
+            <div class="row">
+              <button class="btn btn-small" id="sampleBtn" type="button">Use sample text</button>
+              <button class="btn btn-small btn-ghost" id="clearBtn" type="button">Clear</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <h3>Look</h3>
+            <label>Font
+              <select id="font">
+                <option value="'Lexend', sans-serif">Lexend</option>
+                <option value="'Atkinson Hyperlegible Next', sans-serif">Atkinson Hyperlegible</option>
+                <option value="Verdana, sans-serif">Verdana</option>
+                <option value="Arial, sans-serif">Arial</option>
+              </select>
+            </label>
+            <label>Text size <output id="sizeOut"></output>
+              <input type="range" id="size" min="16" max="40" step="1" />
+            </label>
+            <label>Letter spacing <output id="letterOut"></output>
+              <input type="range" id="letter" min="0" max="0.3" step="0.01" />
+            </label>
+            <label>Word spacing <output id="wordOut"></output>
+              <input type="range" id="word" min="0" max="1" step="0.05" />
+            </label>
+            <label>Line spacing <output id="lineOut"></output>
+              <input type="range" id="line" min="1.2" max="3" step="0.1" />
+            </label>
+            <div class="swatch-label">Background</div>
+            <div class="swatches" id="themes" role="radiogroup" aria-label="Background color">
+              <button type="button" data-theme="cream" aria-label="Cream" class="sw sw-cream"></button>
+              <button type="button" data-theme="blue" aria-label="Soft blue" class="sw sw-blue"></button>
+              <button type="button" data-theme="green" aria-label="Soft green" class="sw sw-green"></button>
+              <button type="button" data-theme="peach" aria-label="Peach" class="sw sw-peach"></button>
+              <button type="button" data-theme="dark" aria-label="Dark" class="sw sw-dark"></button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <h3>Helpers</h3>
+            <label class="toggle"><input type="checkbox" id="chunk" /> <span>One sentence per line</span></label>
+            <label class="toggle"><input type="checkbox" id="bold" /> <span>Bold word beginnings</span></label>
+            <label class="toggle"><input type="checkbox" id="letters" /> <span>Color b, d, p, q</span></label>
+            <label class="toggle"><input type="checkbox" id="hard" /> <span>Underline long words</span></label>
+            <label class="toggle"><input type="checkbox" id="ruler" /> <span>Reading ruler</span></label>
+          </div>
+        </aside>
+
+        <!-- Output -->
+        <div class="reader-main">
+          <div class="toolbar panel">
+            <button class="btn btn-primary" id="playBtn" type="button">▶ Read aloud</button>
+            <button class="btn btn-ghost" id="stopBtn" type="button" disabled>■ Stop</button>
+            <label class="speed">Speed <output id="rateOut"></output>
+              <input type="range" id="rate" min="0.5" max="1.5" step="0.1" />
+            </label>
+            <div class="stats" id="stats"></div>
+          </div>
+
+          <div class="reader-wrap" id="readerWrap">
+            <article id="output" class="output" aria-live="polite"></article>
+            <div class="ruler-shade top" id="shadeTop"></div>
+            <div class="ruler-shade bottom" id="shadeBottom"></div>
+          </div>
+
+          <div class="word-pop panel" id="wordPop" hidden>
+            <div class="wp-word" id="wpWord"></div>
+            <div class="wp-syll" id="wpSyll"></div>
+            <button class="btn btn-small" id="wpSay" type="button">🔊 Say it</button>
+          </div>
+          <p class="hint">Tip: click any word to hear it and see it split into syllables.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <h2>Why it helps</h2>
+      <div class="features">
+        <div class="feature"><span class="f-ico">🔊</span><div><h3>Hear and see together</h3><p>Each word lights up as it's spoken, so the eyes and ears work as a team.</p></div></div>
+        <div class="feature"><span class="f-ico">✂️</span><div><h3>Small steps</h3><p>Long paragraphs become one sentence per line, so there's less to hold in mind.</p></div></div>
+        <div class="feature"><span class="f-ico">🎨</span><div><h3>Calm colors</h3><p>Soft backgrounds cut the glare of black text on bright white.</p></div></div>
+        <div class="feature"><span class="f-ico">📏</span><div><h3>Reading ruler</h3><p>Dims everything except the line you're on, so it's easier not to lose your place.</p></div></div>
+        <div class="feature"><span class="f-ico">🧩</span><div><h3>Syllable help</h3><p>Click a hard word to see it broken into pieces and hear it alone.</p></div></div>
+        <div class="feature"><span class="f-ico">🔒</span><div><h3>Private</h3><p>Everything runs in your browser. Your text never leaves your device.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>ReadBright · made for the hackathon · dyslexia is a difference, not a deficit.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
