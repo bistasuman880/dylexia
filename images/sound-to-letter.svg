@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="t">
+  <title id="t">A spoken sound travels along a long, winding path before it connects to its letter</title>
+  <rect width="320" height="220" rx="18" fill="#eaf4e7"/>
+  <!-- speech bubble with sound -->
+  <path d="M28 52 h88 a14 14 0 0 1 14 14 v42 a14 14 0 0 1 -14 14 h-58 l-18 16 v-16 h-12 a14 14 0 0 1 -14 -14 v-42 a14 14 0 0 1 14 -14 z" fill="#fff" stroke="#cfe0ca" stroke-width="2"/>
+  <text x="72" y="98" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="700" fill="#2f6f8f">/b/</text>
+  <g fill="none" stroke="#2f6f8f" stroke-width="3" stroke-linecap="round" opacity=".55">
+    <path d="M122 60 q10 10 0 22"/><path d="M130 52 q16 18 0 38"/>
+  </g>
+  <!-- winding path -->
+  <path d="M80 150 C110 200 150 120 170 160 S210 210 222 150 S250 90 252 120" fill="none" stroke="#2f6f8f" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="80" cy="150" r="7" fill="#2f6f8f"/>
+  <!-- question mark bubble -->
+  <circle cx="170" cy="100" r="18" fill="#f2b544"/>
+  <text x="170" y="109" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="24" font-weight="700" fill="#26303d">?</text>
+  <!-- letter tile -->
+  <g transform="rotate(6 262 82)">
+    <rect x="226" y="44" width="72" height="76" rx="14" fill="#fff" stroke="#cfe0ca" stroke-width="2"/>
+    <rect x="226" y="108" width="72" height="12" rx="6" fill="#2a9a4a" opacity=".25"/>
+    <text x="262" y="100" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="48" font-weight="700" fill="#1f6fd1">b</text>
+  </g>
+  <!-- sparkle at destination -->
+  <path d="M296 150 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#f2b544"/>
+</svg>

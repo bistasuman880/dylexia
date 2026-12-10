@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="t">
+  <title id="t">A crowded, blurry page of text next to a calm, well-spaced page with one line highlighted</title>
+  <rect width="320" height="220" rx="18" fill="#e9f1f8"/>
+  <!-- crowded page -->
+  <g transform="rotate(-3 82 112)">
+    <rect x="24" y="38" width="116" height="150" rx="10" fill="#fff" stroke="#d3dde8" stroke-width="2"/>
+    <g stroke="#8b95a3" stroke-width="5" stroke-linecap="round" opacity=".75">
+      <path d="M36 56 H128"/><path d="M36 66 H122"/><path d="M36 76 H130"/>
+      <path d="M36 86 H118"/><path d="M36 96 H128"/><path d="M36 106 H112"/>
+      <path d="M36 116 H130"/><path d="M36 126 H120"/><path d="M36 136 H126"/>
+      <path d="M36 146 H110"/><path d="M36 156 H128"/><path d="M36 166 H100"/>
+    </g>
+    <g stroke="#8b95a3" stroke-width="5" stroke-linecap="round" opacity=".35">
+      <path d="M40 60 H124"/><path d="M42 81 H126"/><path d="M38 101 H120"/>
+      <path d="M41 121 H128"/><path d="M39 141 H118"/><path d="M42 161 H122"/>
+    </g>
+  </g>
+  <!-- arrow -->
+  <g fill="none" stroke="#2f6f8f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 112 H172"/><path d="M164 103 L173 112 L164 121"/>
+  </g>
+  <!-- calm page -->
+  <rect x="184" y="38" width="116" height="150" rx="10" fill="#fdf1dc" stroke="#ead9b8" stroke-width="2"/>
+  <rect x="184" y="96" width="116" height="30" fill="#f2b544" opacity=".35"/>
+  <g stroke-linecap="round" stroke-width="6">
+    <path d="M198 64 H270" stroke="#9aa3ae"/>
+    <path d="M198 84 H252" stroke="#9aa3ae"/>
+    <path d="M198 111 H282" stroke="#26303d"/>
+    <path d="M198 140 H262" stroke="#9aa3ae"/>
+    <path d="M198 160 H240" stroke="#9aa3ae"/>
+  </g>
+  <rect x="184" y="38" width="116" height="58" rx="10" fill="#26303d" opacity=".08"/>
+  <rect x="184" y="126" width="116" height="62" rx="10" fill="#26303d" opacity=".08"/>
+</svg>

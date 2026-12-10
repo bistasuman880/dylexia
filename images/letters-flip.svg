@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="t">
+  <title id="t">An open book where the letters b, d, p and q seem to flip and swap places</title>
+  <rect width="320" height="220" rx="18" fill="#fdf1dc"/>
+  <circle cx="270" cy="40" r="46" fill="#f2b544" opacity=".18"/>
+  <circle cx="40" cy="190" r="34" fill="#2f6f8f" opacity=".10"/>
+  <!-- book -->
+  <path d="M160 62 C130 48 92 46 50 54 L50 178 C92 170 130 172 160 186 Z" fill="#fff" stroke="#e1d6c2" stroke-width="2"/>
+  <path d="M160 62 C190 48 228 46 270 54 L270 178 C228 170 190 172 160 186 Z" fill="#fffaf0" stroke="#e1d6c2" stroke-width="2"/>
+  <path d="M160 62 L160 186" stroke="#d8ccb6" stroke-width="2"/>
+  <path d="M50 178 C92 170 130 172 160 186 C190 172 228 170 270 178 L270 186 C228 178 190 180 160 194 C130 180 92 178 50 186 Z" fill="#2f6f8f"/>
+  <!-- letters -->
+  <g font-family="Verdana, Arial, sans-serif" font-weight="700" font-size="46" text-anchor="middle">
+    <text x="85" y="132" fill="#1f6fd1">b</text>
+    <text x="128" y="132" fill="#d0452f" transform="rotate(-14 128 118)">d</text>
+    <text x="192" y="128" fill="#2a9a4a" transform="rotate(10 192 114)">p</text>
+    <text x="236" y="128" fill="#9a4fc7">q</text>
+  </g>
+  <!-- swap arrows -->
+  <g fill="none" stroke="#26303d" stroke-width="2.5" stroke-linecap="round" opacity=".7">
+    <path d="M82 80 C92 66 116 66 126 80"/>
+    <path d="M120 74 L126 80 L118 82"/>
+    <path d="M190 80 C200 66 224 66 234 80"/>
+    <path d="M196 86 L190 80 L198 76"/>
+  </g>
+  <!-- motion sparks -->
+  <g stroke="#f2b544" stroke-width="3" stroke-linecap="round">
+    <path d="M146 100 l8 -6"/><path d="M148 116 l9 0"/>
+    <path d="M174 98 l-8 -6"/><path d="M172 114 l-9 0"/>
+  </g>
+</svg>
