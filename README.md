@@ -18,6 +18,6 @@ Then open `localhost:5173`.
 
 ## Credits
 
-- 3D character and animations: [Mixamo](https://www.mixamo.com) (Remy; Thinking and Happy Idle motions).
+- 3D character and animations: [Mixamo](https://www.mixamo.com) (Remy; Thinking and Happy Idle motions), converted to one compressed `models/sam.glb`.
 - 3D engine: [three.js](https://threejs.org), loaded from a CDN (needs an internet connection).
 - Fonts: Atkinson Hyperlegible Next, Plus Jakarta Sans and Lexend from Google Fonts.

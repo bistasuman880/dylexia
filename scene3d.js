@@ -227,8 +227,8 @@ add(board, rbox(0.2, 0.06, 0.07, 0.015), mat('#4a3b33', 0.8), 0.45, -0.75, 0.12)
 add(board, new THREE.CylinderGeometry(0.03, 0.03, 0.9, 12), wood, 0, -1.5, -0.42).rotation.x = -0.7;
 
 /* ---------- Sam (realistic Mixamo character "Remy") ---------- */
-// models/remy-thinking.fbx : rigged, textured character + "Thinking" motion
-// models/happy-idle.fbx    : "Happy Idle" motion only (same skeleton)
+// models/sam.glb : rigged, textured character with two motions, "think" and "happy"
+// (converted from Mixamo's FBX files and compressed: 29 MB down to about 4 MB)
 
 const sam = new THREE.Group();
 sam.position.set(0.8, 0, 0.95);
@@ -305,12 +305,12 @@ function toStandard(m) {
 }
 
 async function loadSam() {
-  const { FBXLoader } = await import('three/addons/loaders/FBXLoader.js');
-  const loader = new FBXLoader();
-  const [remy, happy] = await Promise.all([
-    loader.loadAsync('models/remy-thinking.fbx'),
-    loader.loadAsync('models/happy-idle.fbx').catch(() => null),
-  ]);
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+  const gltf = await new GLTFLoader().loadAsync('models/sam.glb');
+  const remy = gltf.scene;
+  const clip = (name) => gltf.animations.find((a) => a.name === name) || null;
+  const thinkClip = clip('think') || gltf.animations[0];
+  const happyClip = clip('happy');
 
   remy.scale.setScalar(0.01); // Mixamo works in centimetres
   remy.traverse((o) => {
@@ -336,10 +336,10 @@ async function loadSam() {
     clip.tracks = clip.tracks.filter((t) => !/Hips\.position/.test(t.name));
     return clip;
   };
-  thinkAction = mixer.clipAction(stripRoot(remy.animations[0]));
+  thinkAction = mixer.clipAction(stripRoot(thinkClip));
   thinkAction.play();
-  if (happy && happy.animations[0]) {
-    happyAction = mixer.clipAction(stripRoot(happy.animations[0]));
+  if (happyClip) {
+    happyAction = mixer.clipAction(stripRoot(happyClip));
     happyAction.setEffectiveWeight(0);
     happyAction.play();
   }
