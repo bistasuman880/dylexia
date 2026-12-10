@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script>
+    // Every visit starts with the 3D intro: if this browser tab has not seen it yet, go there first.
+    try { if (!sessionStorage.getItem('rb-intro-seen')) location.replace('index.html'); } catch (e) {}
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReadBright: reading made easier for dyslexic minds</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
